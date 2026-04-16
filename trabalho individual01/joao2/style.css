@@ -1,0 +1,246 @@
+body {
+    display: grid;
+    grid-template-areas:
+        "cabeca cabeca"
+        "braco corpo"
+        "peh peh";
+    grid-template-rows: 120px auto 120px;
+    grid-template-columns: 250px auto;
+    margin: 0;
+    font-family: Arial;
+}
+
+header {
+    grid-area: cabeca;
+    background-color: #ffe600;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+}
+
+.carri {
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    top: 10px;
+    right: 10px;
+}
+
+aside {
+    grid-area: braco;
+    background-color: #111;
+    color: white;
+    padding: 10px;
+}
+
+
+main {
+    grid-area: corpo;
+    background-color: #f3f3f3;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.produto1 {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+
+}
+
+
+.produto1 img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+}
+
+.preco {
+    color: green;
+    font-weight: bold;
+}
+
+button {
+    background: #ffd814;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+
+
+
+footer {
+    grid-area: peh;
+    background-color: #ffe600;
+    text-align: center;
+    padding: 300px;
+}
+
+@media (max-width: 850px) {
+    body {
+        grid-template-areas:
+            "cabeca"
+            "corpo"
+            "braco"
+            "peh";
+        grid-template-columns: 1fr;
+    }
+}
+
+.produto-pagina {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+    background: #f3f3f3;
+}
+
+.produto-imagem img {
+    width: 350px;
+    height: auto;
+    object-fit: contain;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+.produto-imagem2 {
+    width: 50;
+    height: auto;
+    object-fit: contain;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.produto-info2 {
+    max-width: 500px;
+}
+
+.produto-info2 h2 {
+    font-size: 28px;
+}
+
+.preco-grande2 {
+    font-size: 24px;
+    color: green;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.produto-info2 button {
+    margin-top: 20px;
+    padding: 12px;
+    width: 200px;
+    background: #ffd814;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.produto-info button:hover {
+    background: #f7ca00;
+}
+
+.produto-info {
+    max-width: 500px;
+}
+
+.produto-info h2 {
+    font-size: 28px;
+}
+
+.preco-grande {
+    font-size: 24px;
+    color: green;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.produto-info button {
+    margin-top: 20px;
+    padding: 12px;
+    width: 200px;
+    background: #ffd814;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+
+
+@media (max-width: 850px) {
+    .produto-pagina {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .produto-imagem img {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+.promo {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.loginmain {
+    grid-template-rows: 500px;
+
+
+}
+
+.user {
+
+    width: 600px;
+    height: 20px;
+    align-items: first baseline;
+
+
+}
+
+.pass {
+    width: 600px;
+    height: 20px;
+
+
+
+
+}
+
+.bloco_cadastro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+}
+.maincad{
+ grid-template-rows: 500px;
+
+
+}
